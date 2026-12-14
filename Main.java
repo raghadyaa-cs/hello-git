@@ -1,2 +1,1 @@
-// my first project
-// second line
+//my first project
