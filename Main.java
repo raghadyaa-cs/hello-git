@@ -1,3 +1,5 @@
-//my first project
-// second line
-//hii
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("Hello Git");
+    }
+}
